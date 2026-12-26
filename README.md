@@ -1,5 +1,11 @@
 # Ediacara
 
+<!-- github-badges:start -->
+[![Stars](https://img.shields.io/github/stars/rttss-sahil/project-ediacara?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-ediacara/stargazers) [![Forks](https://img.shields.io/github/forks/rttss-sahil/project-ediacara?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-ediacara/network/members) [![Watchers](https://img.shields.io/github/watchers/rttss-sahil/project-ediacara?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-ediacara/watchers) [![Issues](https://img.shields.io/github/issues/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/pulls) [![Contributors](https://img.shields.io/github/contributors/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/graphs/contributors)
+
+[![Last Commit](https://img.shields.io/github/last-commit/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/commits) [![Commit Activity](https://img.shields.io/github/commit-activity/m/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/pulse) [![Top Language](https://img.shields.io/github/languages/top/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara) [![Repo Size](https://img.shields.io/github/repo-size/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara) [![License](https://img.shields.io/github/license/rttss-sahil/project-ediacara?style=flat-square)](https://github.com/rttss-sahil/project-ediacara) [![Release](https://img.shields.io/github/v/release/rttss-sahil/project-ediacara?include_prereleases&style=flat-square)](https://github.com/rttss-sahil/project-ediacara/releases) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/rttss-sahil/project-ediacara/pulls) [![Upstream](https://img.shields.io/badge/Upstream-InforttsOrg%2Fproject-ediacara-blue?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-ediacara)
+<!-- github-badges:end -->
+
 **Market Sentiment Symphony** on Cloudflare Workers. Maps live market sentiment to procedural
 classical music: the Worker turns a ticker into a key, scale, tempo and mood, and the console
 synthesises it.
@@ -126,3 +132,27 @@ Verification recipe: `wrangler dev --port <p>`, then in Playwright check console
 errors, click the `flt-semantics-placeholder` to build the semantics tree, and
 assert on `flt-semantics` `innerText` (CanvasKit renders to canvas, so
 `document.body.innerText` is empty).
+
+<!-- github-insights:start -->
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#rttss-sahil/project-ediacara&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rttss-sahil/project-ediacara&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rttss-sahil/project-ediacara&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rttss-sahil/project-ediacara&type=Date" />
+  </picture>
+</a>
+
+## Contributors & Activity
+
+<a href="https://github.com/rttss-sahil/project-ediacara/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=rttss-sahil/project-ediacara" />
+</a>
+
+- [Pulse & Summary](https://github.com/rttss-sahil/project-ediacara/pulse) · [Commit Activity](https://github.com/rttss-sahil/project-ediacara/graphs/commit-activity) · [Contributors Graph](https://github.com/rttss-sahil/project-ediacara/graphs/contributors) · [Network Graph](https://github.com/rttss-sahil/project-ediacara/network) · [Issues](https://github.com/rttss-sahil/project-ediacara/issues) · [Pull Requests](https://github.com/rttss-sahil/project-ediacara/pulls)
+
+<!-- github-insights:end -->
